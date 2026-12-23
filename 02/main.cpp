@@ -7,7 +7,7 @@ protected:
     std::string name;
 
 public:
-    explicit Shape(const std::string& n) : name(n) {}
+    void Shape(const std::string& n) : name(n) {}
 
     virtual ~Shape() = default;
 
